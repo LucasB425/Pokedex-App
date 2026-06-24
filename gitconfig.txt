@@ -1,0 +1,10 @@
+git config --global user.name LucasB425
+git config --global user.email lucas0203ferbre@gmail.com
+
+npx create-expo-app@latest pokedex
+
+cd pokedex
+
+npm run reset-project
+
+npm i @expo/vector-icons

@@ -1,2 +1,2 @@
-# Pokedex-App
-uma pokedex mobile
+# pokedex-app
+Projeto React Native Expo com dados estáticos da primeira geração Pokemon
